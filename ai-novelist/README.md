@@ -55,3 +55,6 @@ export default tseslint.config({
   },
 })
 ```
+
+## Deployment Status
+Project configured for Vercel deployment with `ai-novelist` as root directory.
